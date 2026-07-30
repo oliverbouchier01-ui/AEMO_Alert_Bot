@@ -5,7 +5,7 @@ import os
 from datetime import datetime
 
 # Real-world threshold ($300/MWh)
-PRICE_THRESHOLD = 300.0  
+PRICE_THRESHOLD = 115.0  
 
 # Securely load the webhook from the system environment
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
