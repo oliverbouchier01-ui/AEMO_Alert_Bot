@@ -19,7 +19,7 @@ jobs:
           python-version: '3.10'
 
       - name: Install dependencies
-        runs: |
+        run: |
           pip install requests pandas
 
       - name: Run AEMO Monitor script
